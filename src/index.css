@@ -1,0 +1,12 @@
+body{
+  font-family: system-ui, sans-serif;
+  padding: 20px;
+}
+input, select, button{
+  padding: 8px;
+  margin: 4px;
+
+}
+button{
+  cursor: pointer;
+}
